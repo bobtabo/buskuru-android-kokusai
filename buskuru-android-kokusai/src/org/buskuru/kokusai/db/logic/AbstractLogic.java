@@ -28,7 +28,7 @@ import com.j256.ormlite.stmt.QueryBuilder;
 /**
  * 基底Logicクラスです。
  * 
- * @author <a href="mailto:nagashiba@adv-co.com">Satoshi Nagashiba</a>
+ * @author <a href="mailto:bobtabo.buhibuhi@gmail.com">Satoshi Nagashiba</a>
  * @version $Revision: 142 $ $Date: 2014-05-18 03:43:59 +0900 (日, 18 5 2014) $
  */
 public class AbstractLogic<T> {

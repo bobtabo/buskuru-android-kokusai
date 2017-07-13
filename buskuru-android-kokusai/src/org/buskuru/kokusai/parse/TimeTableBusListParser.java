@@ -24,7 +24,7 @@ import org.htmlcleaner.TagNode;
 /**
  * 時刻表／バスリストHTMLを解析するクラスです。
  * 
- * @author <a href="mailto:nagashiba@adv-co.com">Satoshi Nagashiba</a>
+ * @author <a href="mailto:bobtabo.buhibuhi@gmail.com">Satoshi Nagashiba</a>
  * @version $Revision: 155 $ $Date: 2014-05-18 19:35:45 +0900 (日, 18 5 2014) $
  */
 public class TimeTableBusListParser extends BaseHtmlParser {

@@ -15,7 +15,7 @@ import com.j256.ormlite.table.DatabaseTable;
 /**
  * お気に入りを格納するエンティティクラスです。
  * 
- * @author <a href="mailto:nagashiba@adv-co.com">Satoshi Nagashiba</a>
+ * @author <a href="mailto:bobtabo.buhibuhi@gmail.com">Satoshi Nagashiba</a>
  * @version $Revision: 77 $ $Date: 2014-04-20 14:22:17 +0900 (日, 20 4 2014) $
  */
 @DatabaseTable(tableName = "favorites")

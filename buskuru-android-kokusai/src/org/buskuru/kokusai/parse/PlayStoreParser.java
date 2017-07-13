@@ -8,7 +8,7 @@ package org.buskuru.kokusai.parse;
 /**
  * PlayストアHTMLを解析するクラスです。
  * 
- * @author <a href="mailto:nagashiba@adv-co.com">Satoshi Nagashiba</a>
+ * @author <a href="mailto:bobtabo.buhibuhi@gmail.com">Satoshi Nagashiba</a>
  * @version $Revision: 294 $ $Date: 2014-12-31 02:32:34 +0900 (水, 31 12 2014) $
  */
 public class PlayStoreParser extends BaseHtmlParser {

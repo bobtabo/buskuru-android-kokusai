@@ -22,7 +22,7 @@ import android.support.v4.app.FragmentActivity;
 /**
  * スタート画面を処理するアクティビティクラスです。
  *
- * @author <a href="mailto:nagashiba@adv-co.com">Satoshi Nagashiba</a>
+ * @author <a href="mailto:bobtabo.buhibuhi@gmail.com">Satoshi Nagashiba</a>
  * @version $Revision: 132 $ $Date: 2014-05-10 19:56:53 +0900 (土, 10 5 2014) $
  */
 public class StartActivity extends FragmentActivity {

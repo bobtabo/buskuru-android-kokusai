@@ -32,7 +32,7 @@ import android.preference.PreferenceManager;
 /**
  * バスナビアプリケーションクラスです。
  *
- * @author <a href="mailto:nagashiba@adv-co.com">Satoshi Nagashiba</a>
+ * @author <a href="mailto:bobtabo.buhibuhi@gmail.com">Satoshi Nagashiba</a>
  * @version $Revision: 371 $ $Date: 2015-01-26 01:49:57 +0900 (月, 26 1 2015) $
  */
 public class BusNaviApplication extends Application implements Constants {

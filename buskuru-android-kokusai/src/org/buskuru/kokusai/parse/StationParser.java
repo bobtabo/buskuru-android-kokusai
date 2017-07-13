@@ -22,7 +22,7 @@ import org.htmlcleaner.TagNode;
 /**
  * バス停HTMLを解析するクラスです。
  * 
- * @author <a href="mailto:nagashiba@adv-co.com">Satoshi Nagashiba</a>
+ * @author <a href="mailto:bobtabo.buhibuhi@gmail.com">Satoshi Nagashiba</a>
  * @version $Revision: 137 $ $Date: 2014-05-14 02:15:25 +0900 (水, 14 5 2014) $
  */
 public class StationParser extends BaseHtmlParser {

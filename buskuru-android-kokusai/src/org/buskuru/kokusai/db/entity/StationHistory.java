@@ -15,7 +15,7 @@ import com.j256.ormlite.table.DatabaseTable;
 /**
  * バス停履歴を格納するエンティティクラスです。
  * 
- * @author <a href="mailto:nagashiba@adv-co.com">Satoshi Nagashiba</a>
+ * @author <a href="mailto:bobtabo.buhibuhi@gmail.com">Satoshi Nagashiba</a>
  * @version $Revision: 132 $ $Date: 2014-05-10 19:56:53 +0900 (土, 10 5 2014) $
  */
 @DatabaseTable(tableName = "station_history")

@@ -10,7 +10,7 @@ package org.buskuru.kokusai.listener;
 /**
  * 広告リスナークラスです。
  * 
- * @author <a href="mailto:nagashiba@adv-co.com">Satoshi Nagashiba</a>
+ * @author <a href="mailto:bobtabo.buhibuhi@gmail.com">Satoshi Nagashiba</a>
  * @version $Revision: 173 $ $Date: 2014-05-23 18:58:37 +0900 (金, 23 5 2014) $
  */
 public class AdListener extends com.google.android.gms.ads.AdListener {

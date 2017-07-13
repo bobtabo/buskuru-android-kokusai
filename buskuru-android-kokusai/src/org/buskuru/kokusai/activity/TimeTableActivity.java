@@ -29,7 +29,7 @@ import android.webkit.WebViewClient;
 /**
  * 時刻表画面を処理するアクティビティクラスです。
  *
- * @author <a href="mailto:nagashiba@adv-co.com">Satoshi Nagashiba</a>
+ * @author <a href="mailto:bobtabo.buhibuhi@gmail.com">Satoshi Nagashiba</a>
  * @version $Revision: 141 $ $Date: 2014-05-16 02:56:08 +0900 (金, 16 5 2014) $
  */
 @SuppressWarnings("deprecation")

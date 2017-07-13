@@ -21,7 +21,7 @@ import org.htmlcleaner.TagNode;
 /**
  * 時刻表／バス停HTMLを解析するクラスです。
  * 
- * @author <a href="mailto:nagashiba@adv-co.com">Satoshi Nagashiba</a>
+ * @author <a href="mailto:bobtabo.buhibuhi@gmail.com">Satoshi Nagashiba</a>
  * @version $Revision: 138 $ $Date: 2014-05-14 12:53:09 +0900 (水, 14 5 2014) $
  */
 public class TimeTableStationParser extends BaseHtmlParser {

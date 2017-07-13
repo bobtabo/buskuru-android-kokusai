@@ -12,7 +12,7 @@ import java.io.Serializable;
 /**
  * バス接近情報を格納するDTOクラスです。
  * 
- * @author <a href="mailto:nagashiba@adv-co.com">Satoshi Nagashiba</a>
+ * @author <a href="mailto:bobtabo.buhibuhi@gmail.com">Satoshi Nagashiba</a>
  * @version $Revision: 76 $ $Date: 2014-04-20 14:13:57 +0900 (日, 20 4 2014) $
  */
 public class NavigationDto implements Serializable {

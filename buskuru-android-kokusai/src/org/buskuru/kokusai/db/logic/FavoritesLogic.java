@@ -20,7 +20,7 @@ import com.j256.ormlite.stmt.QueryBuilder;
 /**
  * お気に入りLogicクラスです。
  * 
- * @author <a href="mailto:nagashiba@adv-co.com">Satoshi Nagashiba</a>
+ * @author <a href="mailto:bobtabo.buhibuhi@gmail.com">Satoshi Nagashiba</a>
  * @version $Revision: 463 $ $Date: 2015-02-04 02:03:33 +0900 (水, 04 2 2015) $
  */
 public class FavoritesLogic extends AbstractLogic<Favorites> {

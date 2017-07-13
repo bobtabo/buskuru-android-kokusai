@@ -25,7 +25,7 @@ import android.annotation.SuppressLint;
 /**
  * 日付関連のユーティリティクラスです。
  * 
- * @author <a href="mailto:nagashiba@adv-co.com">Satoshi Nagashiba</a>
+ * @author <a href="mailto:bobtabo.buhibuhi@gmail.com">Satoshi Nagashiba</a>
  * @version $Revision: 381 $ $Date: 2015-01-26 02:12:37 +0900 (月, 26 1 2015) $
  */
 public class DateUtil {

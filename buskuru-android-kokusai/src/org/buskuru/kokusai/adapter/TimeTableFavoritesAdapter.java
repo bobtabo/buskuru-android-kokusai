@@ -22,7 +22,7 @@ import android.widget.TextView;
 /**
  * 停留所リストのアダプタクラスです。
  * 
- * @author <a href="mailto:nagashiba@adv-co.com">Satoshi Nagashiba</a>
+ * @author <a href="mailto:bobtabo.buhibuhi@gmail.com">Satoshi Nagashiba</a>
  * @version $Revision: 370 $ $Date: 2015-01-26 01:49:44 +0900 (月, 26 1 2015) $
  */
 public class TimeTableFavoritesAdapter extends SimpleAdapter {

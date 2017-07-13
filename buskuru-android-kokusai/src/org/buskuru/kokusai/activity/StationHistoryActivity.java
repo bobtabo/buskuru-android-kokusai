@@ -31,7 +31,7 @@ import android.widget.ListView;
 /**
  * 停留所履歴を処理するアクティビティクラスです。
  * 
- * @author <a href="mailto:nagashiba@adv-co.com">Satoshi Nagashiba</a>
+ * @author <a href="mailto:bobtabo.buhibuhi@gmail.com">Satoshi Nagashiba</a>
  * @version $Revision: 140 $ $Date: 2014-05-16 02:32:07 +0900 (金, 16 5 2014) $
  */
 public class StationHistoryActivity extends BaseActivity implements OnItemClickListener,

@@ -40,7 +40,7 @@ import android.widget.GridView;
 /**
  * 時刻表／50音停留所検索画面を処理するアクティビティクラスです。
  *
- * @author <a href="mailto:nagashiba@adv-co.com">Satoshi Nagashiba</a>
+ * @author <a href="mailto:bobtabo.buhibuhi@gmail.com">Satoshi Nagashiba</a>
  * @version $Revision: 157 $ $Date: 2014-05-18 19:38:15 +0900 (日, 18 5 2014) $
  */
 public class TimeTableStationActivity extends BaseActivity implements OnItemClickListener {

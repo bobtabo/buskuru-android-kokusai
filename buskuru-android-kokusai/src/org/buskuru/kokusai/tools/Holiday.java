@@ -17,7 +17,7 @@ import org.buskuru.kokusai.util.DateUtil;
 /**
  * 休日を処理するクラスです。
  * 
- * @author <a href="mailto:nagashiba@adv-co.com">Satoshi Nagashiba</a>
+ * @author <a href="mailto:bobtabo.buhibuhi@gmail.com">Satoshi Nagashiba</a>
  * @version $Revision: 298 $ $Date: 2015-01-05 22:35:55 +0900 (月, 05 1 2015) $
  */
 public class Holiday {
